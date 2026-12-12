@@ -16,7 +16,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/mt-textablex.git
+   git clone https://github.com/MannXo/mt-textablex.git
    cd mt-textablex
    ```
 
@@ -71,19 +71,21 @@ See the [ToTTo GitHub evaluation instructions](https://github.com/google-researc
 
 If you use MT-TexTableX or our code in your work, please cite:
 
-```
-@article{mohammadalizadeh2025mttextablex,
-  title = {MT-TexTableX: a multitask learning approach to table-to-text generation},
-  author = {Parman Mohammadalizadeh and Leila Safari},
+```bibtex
+@article{mohammadalizadeh2026mttextablex,
+  title   = {{MT-TexTableX}: A multitask learning approach to table-to-text generation},
+  author  = {Mohammadalizadeh, Parman and Safari, Leila},
   journal = {Expert Systems with Applications},
-  year = {2025},
-  issn = {0957-4174},
-  doi = {10.1016/j.eswa.2025.129060},
-  url = {https://www.sciencedirect.com/science/article/pii/S0957417425026776}
+  volume  = {296},
+  pages   = {129060},
+  year    = {2026},
+  doi     = {10.1016/j.eswa.2025.129060}
 }
 ```
 
-📄 [Pre-proof article](https://www.sciencedirect.com/science/article/pii/S0957417425026776)
+See also [CITATION.cff](CITATION.cff).
+
+📄 [Article](https://doi.org/10.1016/j.eswa.2025.129060)
 
 ---
 

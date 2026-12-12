@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "MT-TexTableX"
+repository-code: "https://github.com/MannXo/mt-textablex"
+authors:
+  - family-names: Mohammadalizadeh
+    given-names: Parman
+    orcid: "https://orcid.org/0009-0000-4137-8956"
+  - family-names: Safari
+    given-names: Leila
+    orcid: "https://orcid.org/0000-0002-2872-0937"
+preferred-citation:
+  type: article
+  title: "MT-TexTableX: A multitask learning approach to table-to-text generation"
+  authors:
+    - family-names: Mohammadalizadeh
+      given-names: Parman
+      orcid: "https://orcid.org/0009-0000-4137-8956"
+    - family-names: Safari
+      given-names: Leila
+      orcid: "https://orcid.org/0000-0002-2872-0937"
+  journal: "Expert Systems with Applications"
+  volume: 296
+  start: 129060
+  year: 2026
+  doi: "10.1016/j.eswa.2025.129060"
+  publisher:
+    name: Elsevier
